@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>Support · SPEEDBOX</title>
+<style>
+@font-face{font-family:V;src:url(assets/Vazirmatn-Regular.ttf) format('truetype');font-display:swap}
+@font-face{font-family:V;src:url(assets/Vazirmatn-Bold.ttf) format('truetype');font-weight:bold;font-display:swap}
+*{box-sizing:border-box}
+html{background:#070912;color:#f7f6ff;font:16px/1.67 V,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body,main,h1,h2,p,ul{margin:0}
+.backdrop{position:fixed;inset:0;overflow:hidden;pointer-events:none;background:linear-gradient(147deg,#090b16,#101328 36%,#11102a 70%,#070912)}
+.backdrop::before,.backdrop::after{position:absolute;content:'';aspect-ratio:1;border-radius:50%}
+.backdrop::before{width:max(300px,43vw);right:min(-90px,-12vw);top:min(-110px,-17vw);background:radial-gradient(circle,#8b7cff57,#4d8dff14 70%)}
+.backdrop::after{width:max(330px,45vw);left:min(-100px,-13vw);bottom:min(-130px,-18vw);background:radial-gradient(circle,#46d9ff3d,#5bffc50c 70%)}
+.backdrop i{position:absolute;top:120px;left:18%;width:max(210px,24vw);aspect-ratio:1;background:radial-gradient(closest-side,#ff65c319,transparent)}
+body{--gutter:clamp(21px,4vw,88px);--edge:clamp(12px,2.5vw,64px)}
+header,main{position:relative;width:100%;padding-left:calc(var(--gutter) + env(safe-area-inset-left));padding-right:calc(var(--gutter) + env(safe-area-inset-right))}
+header{display:flex;align-items:center;gap:9px;padding-block:calc(18px + env(safe-area-inset-top)) 18px;direction:ltr}
+header:after{content:'';position:absolute;bottom:0;left:calc(var(--edge) + env(safe-area-inset-left));right:calc(var(--edge) + env(safe-area-inset-right));height:1px;background:linear-gradient(90deg,#6a5ae0,#22d3ee 35%,#9b8cff 65%,#6a5ae0);box-shadow:0 0 10px #22d3ee66}
+header img{width:34px;height:34px}
+header b{font-size:1.26rem;letter-spacing:.35px;background:linear-gradient(96deg,#b8b5ff,#22d3ee);background-clip:text;-webkit-background-clip:text;color:transparent}
+label{position:relative;margin-left:auto;display:flex;align-items:center;gap:7px;background:#ffffff0a;border:1px solid #ffffff2b;border-radius:12px;padding:6px 12px;font-weight:700;font-size:.9rem}
+label:focus-within,label:hover{outline:2px solid #77deff}
+select{cursor:pointer;color:white;background:#161733;position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px}
+svg{display:block;flex-shrink:0;width:21px;height:21px;stroke:currentColor;stroke-width:1.85;fill:none;stroke-linejoin:round;stroke-linecap:round}
+article{padding-block:30px calc(30px + env(safe-area-inset-bottom));overflow-wrap:anywhere}
+article[dir=rtl]{line-height:1.84}
+h1{font-size:clamp(1.55rem,4vw,2rem);line-height:1.4;margin-bottom:16px}
+h2{display:flex;align-items:center;gap:9px;font-size:1.12rem;line-height:1.56;margin-bottom:10px}
+p,li{color:#cdd0e3}strong{color:#f6f5ff}
+section{--accent:#52ddff;border-top:1px solid #ffffff21;padding-top:22px;margin-top:22px}
+section:nth-of-type(3n+2){--accent:#ac98ff}section:nth-of-type(3n){--accent:#61e7ca}
+h2 svg,li::marker{color:var(--accent)}
+ul{padding-inline-start:1.18em}
+p+p,li+li,ul+p,p+ul{margin-top:6px}
+@media(max-width:520px){html{font-size:15px}article{padding-top:24px}header b{font-size:1.2rem}}
+a{color:#77deff;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid #77deff;outline-offset:4px}
+nav{border-top:1px solid #ffffff21;margin-top:24px;padding-top:22px}
+.report{display:inline-flex;align-items:center;gap:8px;margin-block:18px 6px;padding:10px 18px;border-radius:12px;background:#5741cc;color:white;font-weight:bold;text-decoration:none}
+.report:hover{background:#674ee2}
+.report svg{height:18px;width:18px}
+</style>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"><i></i></div>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="i0" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v2"/></symbol>
+<symbol id="i1" viewBox="0 0 24 24"><path d="M12 2 3.5 5v6Q4 18 12 22q8-4 8.5-11V5ZM8 12l3 3 5-6"/></symbol>
+<symbol id="i2" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+<symbol id="i3" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+<symbol id="i4" viewBox="0 0 24 24"><path d="M3 6h18m-15 0 1 15h10l1-15M9 6V3h6v3m-5 5v6m4-6v6"/></symbol>
+</svg>
+<header><img src="assets/logo.png" alt=""><b>SPEEDBOX</b>
+<label><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h12M8 2v3m4 0C11 10 8 14 3 17m2-9c1.5 3.2 4 5.4 6 6.4M12 22l5-13 5 13m-8.5-4h7"/></svg>
+<span id="code">EN</span><select aria-label="Language"><option value="en" lang="en">English</option><option value="ar" lang="ar">العربية</option><option value="fa" lang="fa">فارسی</option><option value="es" lang="es">Español</option><option value="fr" lang="fr">Français</option><option value="tr" lang="tr">Türkçe</option><option value="zh" lang="zh">中文</option></select></label></header>
+<main><article lang="en" dir="ltr"><h1>Support</h1><section><h2><svg aria-hidden="true"><use href="#i3"/></svg>Get connected</h2><p>Paste your subscription link on the sign-in screen or scan its QR code. Choose a location, then connect.</p></section><section><h2><svg aria-hidden="true"><use href="#i1"/></svg>If the connection fails</h2><p>Check your internet connection, refresh your subscription and try another location. If your link is expired or invalid, contact the provider who issued it.</p></section><section><h2><svg aria-hidden="true"><use href="#i2"/></svg>Report an app issue</h2><p>Include the SPEEDBOX version, your operating system and the steps that led to the problem. GitHub reports are public. Never include subscription links, QR codes, passwords, server addresses, logs or private screenshots.</p></section><a class="report" href="https://github.com/rahavard01/SPEEDBOX-Docs/issues/new" rel="noreferrer">Report on GitHub<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 5h6v6M19 5 9 15M10 5H5v14h14v-5"/></svg></a><nav><a href="privacy.html">Privacy Policy</a></nav></article>
+<article lang="ar" dir="rtl" hidden><h1>الدعم</h1><section><h2><svg aria-hidden="true"><use href="#i3"/></svg>الاتصال</h2><p>أدخل رابط الاشتراك في شاشة تسجيل الدخول أو امسح رمز QR. اختر موقعًا ثم اتصل.</p></section><section><h2><svg aria-hidden="true"><use href="#i1"/></svg>إذا تعذّر الاتصال</h2><p>تحقق من اتصال الإنترنت وحدّث اشتراكك وجرّب موقعًا آخر. إذا كان الرابط منتهي الصلاحية أو غير صالح، فتواصل مع مزوّد الاشتراك.</p></section><section><h2><svg aria-hidden="true"><use href="#i2"/></svg>الإبلاغ عن مشكلة في التطبيق</h2><p>اذكر إصدار SPEEDBOX ونظام التشغيل وخطوات ظهور المشكلة. البلاغات على GitHub عامة. لا تنشر روابط الاشتراك أو رموز QR أو كلمات المرور أو عناوين الخوادم أو السجلات أو صورًا تتضمن معلومات شخصية.</p></section><a class="report" href="https://github.com/rahavard01/SPEEDBOX-Docs/issues/new" rel="noreferrer">إرسال بلاغ على GitHub<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 5h6v6M19 5 9 15M10 5H5v14h14v-5"/></svg></a><nav><a href="privacy.html">سياسة الخصوصية</a></nav></article>
+<article lang="fa" dir="rtl" hidden><h1>پشتیبانی</h1><section><h2><svg aria-hidden="true"><use href="#i3"/></svg>شروع اتصال</h2><p>در صفحهٔ ورود، لینک اشتراک را وارد کنید یا کد QR آن را اسکن کنید. سپس یک موقعیت را انتخاب کنید و دکمهٔ اتصال را بزنید.</p></section><section><h2><svg aria-hidden="true"><use href="#i1"/></svg>اگر وصل نمی‌شوید</h2><p>اتصال اینترنت را بررسی کنید، اشتراک را به‌روزرسانی کنید و یک موقعیت دیگر را امتحان کنید. اگر لینک نامعتبر است یا اعتبار آن تمام شده، با ارائه‌دهندهٔ اشتراک تماس بگیرید.</p></section><section><h2><svg aria-hidden="true"><use href="#i2"/></svg>گزارش مشکل برنامه</h2><p>نسخهٔ اسپیدباکس، سیستم‌عامل و مراحلی را که به مشکل منجر شده‌اند بنویسید. گزارش‌های گیت‌هاب عمومی‌اند. لینک اشتراک، کد QR، رمز، آدرس سرور، لاگ یا تصویر حاوی اطلاعات شخصی را نفرستید.</p></section><a class="report" href="https://github.com/rahavard01/SPEEDBOX-Docs/issues/new" rel="noreferrer">ثبت گزارش در گیت‌هاب<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 5h6v6M19 5 9 15M10 5H5v14h14v-5"/></svg></a><nav><a href="privacy.html">سیاست حریم خصوصی</a></nav></article>
+<article lang="es" dir="ltr" hidden><h1>Soporte</h1><section><h2><svg aria-hidden="true"><use href="#i3"/></svg>Cómo conectarte</h2><p>Introduce el enlace de suscripción en la pantalla de inicio de sesión o escanea su código QR. Elige una ubicación y conéctate.</p></section><section><h2><svg aria-hidden="true"><use href="#i1"/></svg>Si falla la conexión</h2><p>Comprueba tu conexión a Internet, actualiza la suscripción y prueba otra ubicación. Si el enlace ha caducado o no es válido, ponte en contacto con tu proveedor.</p></section><section><h2><svg aria-hidden="true"><use href="#i2"/></svg>Informar de un problema</h2><p>Indica la versión de SPEEDBOX, el sistema operativo y los pasos para reproducir el problema. Los informes de GitHub son públicos. No incluyas enlaces de suscripción, códigos QR, contraseñas, direcciones de servidores, registros ni capturas con datos personales.</p></section><a class="report" href="https://github.com/rahavard01/SPEEDBOX-Docs/issues/new" rel="noreferrer">Informar en GitHub<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 5h6v6M19 5 9 15M10 5H5v14h14v-5"/></svg></a><nav><a href="privacy.html">Política de privacidad</a></nav></article>
+<article lang="fr" dir="ltr" hidden><h1>Assistance</h1><section><h2><svg aria-hidden="true"><use href="#i3"/></svg>Se connecter</h2><p>Collez le lien d’abonnement sur l’écran de connexion ou scannez son code QR. Choisissez un emplacement et connectez-vous.</p></section><section><h2><svg aria-hidden="true"><use href="#i1"/></svg>En cas d’échec</h2><p>Vérifiez votre accès à Internet, actualisez votre abonnement et essayez un autre emplacement. Si le lien a expiré ou est invalide, contactez votre fournisseur.</p></section><section><h2><svg aria-hidden="true"><use href="#i2"/></svg>Signaler un problème</h2><p>Précisez la version de SPEEDBOX, le système d’exploitation et les étapes pour reproduire le problème. Les signalements sur GitHub sont publics. Ne publiez ni liens d’abonnement, ni codes QR, ni mots de passe, ni adresses de serveur, ni journaux, ni captures contenant des données personnelles.</p></section><a class="report" href="https://github.com/rahavard01/SPEEDBOX-Docs/issues/new" rel="noreferrer">Signaler sur GitHub<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 5h6v6M19 5 9 15M10 5H5v14h14v-5"/></svg></a><nav><a href="privacy.html">Politique de confidentialité</a></nav></article>
+<article lang="tr" dir="ltr" hidden><h1>Destek</h1><section><h2><svg aria-hidden="true"><use href="#i3"/></svg>Bağlanma</h2><p>Giriş ekranına abonelik bağlantınızı yapıştırın veya QR kodunu tarayın. Bir konum seçin ve bağlanın.</p></section><section><h2><svg aria-hidden="true"><use href="#i1"/></svg>Bağlantı kurulamazsa</h2><p>İnternet bağlantınızı kontrol edin, aboneliğinizi yenileyin ve başka bir konum deneyin. Bağlantı geçersizse veya süresi dolmuşsa sağlayıcınıza başvurun.</p></section><section><h2><svg aria-hidden="true"><use href="#i2"/></svg>Uygulama sorunu bildirme</h2><p>SPEEDBOX sürümünü, işletim sisteminizi ve soruna yol açan adımları belirtin. GitHub bildirimleri herkese açıktır. Abonelik bağlantıları, QR kodları, parolalar, sunucu adresleri, günlükler veya kişisel bilgiler içeren ekran görüntüleri paylaşmayın.</p></section><a class="report" href="https://github.com/rahavard01/SPEEDBOX-Docs/issues/new" rel="noreferrer">GitHub’da bildir<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 5h6v6M19 5 9 15M10 5H5v14h14v-5"/></svg></a><nav><a href="privacy.html">Gizlilik Politikası</a></nav></article>
+<article lang="zh" dir="ltr" hidden><h1>支持</h1><section><h2><svg aria-hidden="true"><use href="#i3"/></svg>如何连接</h2><p>在登录界面粘贴订阅链接或扫描订阅二维码。选择一个位置，然后连接。</p></section><section><h2><svg aria-hidden="true"><use href="#i1"/></svg>无法连接时</h2><p>请检查网络连接，刷新订阅并尝试其他位置。如果链接已失效或过期，请联系订阅提供方。</p></section><section><h2><svg aria-hidden="true"><use href="#i2"/></svg>反馈应用问题</h2><p>请提供 SPEEDBOX 版本、操作系统和复现问题的步骤。GitHub 上的反馈是公开的。请勿提交订阅链接、二维码、密码、服务器地址、日志或包含个人信息的截图。</p></section><a class="report" href="https://github.com/rahavard01/SPEEDBOX-Docs/issues/new" rel="noreferrer">在 GitHub 上反馈<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 5h6v6M19 5 9 15M10 5H5v14h14v-5"/></svg></a><nav><a href="privacy.html">隐私政策</a></nav></article></main>
+<script>
+const menu = document.querySelector('select');
+const articles = Array.from(document.querySelectorAll('article'));
+function displayLanguage(lang) {
+ const active = articles.find(item => item.lang === lang) || articles[0];
+ for (const item of articles) item.hidden = item !== active;
+ document.documentElement.lang = active.lang;
+ document.documentElement.dir = active.dir;
+ document.title = active.querySelector('h1').textContent + ' · SPEEDBOX';
+ active.querySelector('nav a').search = '?lang=' + active.lang;
+ menu.value = active.lang;
+ document.getElementById('code').textContent = active.lang.toUpperCase();
+}
+const url = new URL(location.href);
+displayLanguage(url.searchParams.get('lang') || navigator.language.split('-')[0]);
+menu.addEventListener('change', () => {
+ displayLanguage(menu.value);
+ if (url.protocol === 'https:' || url.protocol === 'http:') {
+  url.searchParams.set('lang', menu.value);
+  history.replaceState(null,'',url);
+ }
+});
+</script>
+</body>
+</html>
