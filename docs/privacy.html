@@ -79,7 +79,7 @@ function displayLanguage(lang) {
  document.getElementById('code').textContent = active.lang.toUpperCase();
 }
 const url = new URL(location.href);
-displayLanguage(url.searchParams.get('lang') || navigator.language.split('-')[0]);
+displayLanguage(url.searchParams.get('lang') || 'en');
 menu.addEventListener('change', () => {
  displayLanguage(menu.value);
  if (url.protocol === 'https:' || url.protocol === 'http:') {
